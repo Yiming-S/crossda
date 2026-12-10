@@ -102,3 +102,7 @@ If you use `crossda` in academic work, please cite the associated paper (BibTeX 
 ## License
 
 [MIT](LICENSE) © Yiming Shen and David Degras
+
+---
+
+**Author:** [Yiming Shen](https://yimings.com.cn) · ORCID [0009-0004-6282-3755](https://orcid.org/0009-0004-6282-3755) · Project page: [yimings.com.cn/portfolio/2026-python-package-crossda/](https://yimings.com.cn/portfolio/2026-python-package-crossda/)
